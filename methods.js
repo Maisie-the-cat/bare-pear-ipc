@@ -50,7 +50,8 @@ const methods = [
   { id: 51, name: 'provision', stream: true },
   { id: 52, name: 'multisig', stream: true },
   { id: 53, name: 'install', stream: true },
-  { id: 54, name: 'cores', stream: true }
+  { id: 54, name: 'cores', stream: true },
+  { id: 55, name: 'blindPeer', stream: true }
 ]
 
 module.exports = methods
